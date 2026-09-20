@@ -13,3 +13,5 @@ def two_sum(nums: list[int], target: int) -> list[int]:
 numbers = [2, 7, 11, 15]
 target_sum = 9
 print(two_sum(numbers, target_sum))  # Output: [0, 1]
+
+
